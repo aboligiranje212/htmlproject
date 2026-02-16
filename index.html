@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Business Solutions | Corporate</title>
+    <style>
+        :root {
+            --bg-dark: #0c2635;
+            --bg-accent: #053850;
+            --light-gray: #dcdcdc;
+            --soft-blue: #e9f2f4;
+            --text-main: #5a6770;
+            --white: #ffffff;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(to bottom, var(--white) 40%, var(--bg-accent) 40%);
+            min-height: 100vh;
+        }
+
+        .main-header {
+            background-color: var(--bg-dark);
+            height: 140px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .brand-logo {
+            font-size: 64px;
+            padding-left: 10%;
+            margin: 0;
+            font-weight: normal;
+        }
+
+        .brand__part-one { color: #8f9ba2; }
+        .brand__part-two { color: #e8f1f4; }
+
+        .main-nav {
+            position: absolute;
+            bottom: -30px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80%;
+            background-color: var(--light-gray);
+            height: 60px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            z-index: 10;
+        }
+
+        .nav__list {
+            list-style: none;
+            display: flex;
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+
+        .nav__item a {
+            text-decoration: none;
+            color: var(--bg-dark);
+            font-weight: 800;
+            text-transform: capitalize;
+            padding: 20px;
+            transition: background 0.3s;
+        }
+
+        .nav__item a:hover {
+            background-color: #b4c3c7;
+            color: var(--text-main);
+        }
+
+        .content-wrapper {
+            width: 80%;
+            margin: 0 auto 0;
+            background-color: var(--white);
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        .hero-grid {
+            display: flex;
+            height: 300px;
+        }
+
+        .hero__main { flex: 2; }
+        .hero__side { 
+            
+            display: flex; 
+            flex-direction: column;
+            gap: 2px;
+            padding-left: 2px;
+        }
+        .hero__info-box{
+            background-color:#ffffff;
+            width: 30%;
+        }
+
+        .hero-grid img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+        .hero__side { 
+            height: 50%;
+        }
+
+        .services-row {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+        }
+
+        .service-card {
+            display: flex;
+            padding: 20px;
+            gap: 15px;
+            align-items: flex-start;
+        }
+
+        .service-card--alt { background-color: var(--soft-blue); }
+        .service-card--gray { background-color: var(--light-gray); }
+
+        .service-card__img {
+            width: 100px;
+            height: 100px;
+            flex-shrink: 0;
+        }
+
+        .service-card__img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 4px;
+        }
+
+        .service-card__title {
+            margin: 0 0 5px 0;
+            font-size: 1.1rem;
+            color: var(--bg-dark);
+        }
+
+        /* UPDATED: Full width background section for OUR AIM */
+        .aim-section {
+            width: 100%;
+            background-color: var(--bg-accent);
+            color: var(--white);
+            text-align: center;
+            padding-bottom: 50px;
+        }
+
+        .aim-container {
+            width: 60%;
+            margin: 0 auto;
+        }
+
+        .aim-section h2 {
+            padding-top: 40px;
+            margin-bottom: 30px;
+            letter-spacing: 2px;
+        }
+
+        .aim-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            text-align: left;
+            margin: 100px;
+        }
+
+        .aim-item__header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 5px;
+        }
+
+        .aim-item__icon {
+            width: 60px; /* Adjusted size for better layout */
+            height: 60px;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+
+        .aim-item__text {
+            font-size: 0.95rem;
+            color: #b0bec5;
+            line-height: 1.4;
+        }
+
+        .site-footer {
+            background-color: var(--bg-dark);
+            color: var(--white);
+            padding: 40px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+
+        .site-footer {
+            background-color: var(--bg-dark);
+            color: var(--white);
+            padding: 40px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+
+        .footer-col h4 { margin-top: 0; border-bottom: 1px solid #334e5e; padding-bottom: 5px; }
+        .footer-col p { font-size: 0.9rem; margin: 5px 0; color: #cbd5e0; }
+
+    </style>
+</head>
+<body>
+
+    <header class="main-header">
+        <h1 class="brand-logo">
+            <span class="brand__part-one">Business</span><span class="brand__part-two">Solutions</span>
+        </h1>
+        <nav class="main-nav">
+            <ul class="nav__list">
+                <li class="nav__item"><a href="#">Home</a></li>
+                <li class="nav__item"><a href="about.html">About us</a></li>
+                <li class="nav__item"><a href="services.html">Services</a></li>
+                <li class="nav__item"><a href="connect.html">Connect</a></li>
+                <li class="nav__item"><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="content-wrapper">
+        <section class="hero-grid">
+            <div class="hero__info-box">
+            </div>
+            <div class="hero__main">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe63FupXBFYkqn36AZ9-brrYir9JCaHFGYmpiYhdOiC9UiP8Gc" alt="Team Discussion">
+            </div>
+            <div class="hero__side">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeK9p7msfaPic71xaEE6GjarDTbPeVPlZJmFXw52o43H5rchER" alt="Handshake">
+                <img src="https://media.bizj.us/view/img/10147385/howtointerviewattire*280xx2715-1810-0-0.jpg" alt="Business Group">
+            </div>
+        </section>
+
+        <section class="services-row">
+            <article class="service-card service-card--alt">
+                <div class="service-card__img"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe63FupXBFYkqn36AZ9-brrYir9JCaHFGYmpiYhdOiC9UiP8Gc" alt="Icon"></div>
+                <div class="service-card__info">
+                    <h3 class="service-card__title">Market Leaders</h3>
+                    <p>Empowering top game leaders to dominate markets effectively.</p>
+                </div>
+            </article>
+
+            <article class="service-card service-card--gray">
+                <div class="service-card__img"><img src="https://www.shutterstock.com/image-photo/flags-different-countries-together-usflag-600w-750031291.jpg" alt="Icon"></div>
+                <div class="service-card__info">
+                    <h3 class="service-card__title">Global Client Base</h3>
+                    <p>Serving a diverse and trusted global clientele across borders.</p>
+                </div>
+            </article>
+
+            <article class="service-card service-card--gray">
+                <div class="service-card__img"><img src="https://media.bizj.us/view/img/10147385/howtointerviewattire*280xx2715-1810-0-0.jpg" alt="Icon"></div>
+                <div class="service-card__info">
+                    <h3 class="service-card__title">Fresh Energy</h3>
+                    <p>Combining experience and fresh energy to transform business.</p>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <section class="aim-section">
+        <h2>OUR AIM</h2>
+        <div class="aim-grid">
+            <div class="aim-item">
+                <div class="aim-item__header">
+                    <img src="https://media.licdn.com/dms/image/v2/C560BAQH65q9vK7n0fA/company-logo_200_200/company-logo_200_200/0/1631339671614?e=2147483647&v=beta&t=Fsomn3tWUnqZJeKjo7WKcgRGQD8vy_yi6erYe413j9U" class="aim-item__icon" alt="">
+                    <h4>Expand Global Reach</h4>
+                </div>
+                <p class="aim-item__text">Connecting businesses worldwide with innovative IT solutions.</p>
+            </div>
+
+            <div class="aim-item">
+                <div class="aim-item__header">
+                    <img src="https://3.imimg.com/data3/OD/IH/MY-5567480/images-tools-125x125.jpg" class="aim-item__icon" alt="">
+                    <h4>Cutting-edge Tech</h4>
+                </div>
+                <p class="aim-item__text">Empowering innovation with the most advanced technologies.</p>
+            </div>
+
+            <div class="aim-item">
+                <div class="aim-item__header">
+                    <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDq1pu1UWfwNX96Ais-e2FITlQgTJ0Vo72kDCsuFPFDtdmj5Wu" class="aim-item__icon" alt="">
+                    <h4>Precise Solutions</h4>
+                </div>
+                <p class="aim-item__text">Solving challenges with accuracy and expertise every time.</p>
+            </div>
+
+            <div class="aim-item">
+                <div class="aim-item__header">
+                    <img src="https://schestowitz.com/images/graph.jpg" class="aim-item__icon" alt="">
+                    <h4>Diverse Industries</h4>
+                </div>
+                <p class="aim-item__text">Meeting diverse industry needs with tailored digital strategies.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-col">
+            <h4>Contact Us</h4>
+            <p>Email: contact@business-solutions.com</p>
+            <p>Address: Zeal Chowk, Narhe, Pune 411041</p>
+            <p>Phone: +91 7773934201</p>
+        </div>
+        <div class="footer-col">
+            <h4>Get Updated</h4>
+            <p>Corporate Blog</p>
+            <p>Facebook</p>
+            <p>Twitter</p>
+        </div>
+        <div class="footer-col">
+            <p>&copy; 2026 Business Solutions</p>
+            <p>All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

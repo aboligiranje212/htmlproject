@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Services | Business Solutions</title>
+    <style>
+        :root {
+            --bg-dark: #0c2635;
+            --bg-accent: #053850;
+            --light-gray: #dcdcdc;
+            --soft-blue: #e9f2f4;
+            --text-main: #5a6770;
+            --white: #ffffff;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            /* Matches your background request: white top, blue bottom */
+            background: linear-gradient(to bottom, var(--white) 140px, var(--bg-accent) 140px);
+            min-height: 100vh;
+            color: var(--text-main);
+        }
+
+        .main-header {
+            background-color: var(--bg-dark);
+            height: 140px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .brand-logo {
+            font-size: 64px;
+            padding-left: 10%;
+            margin: 0;
+            font-weight: normal;
+        }
+
+        .brand__part-one { color: #8f9ba2; }
+        .brand__part-two { color: #e8f1f4; }
+
+        .main-nav {
+            position: absolute;
+            bottom: -30px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80%;
+            background-color: var(--light-gray);
+            height: 60px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            z-index: 10;
+        }
+
+        .nav__list {
+            list-style: none;
+            display: flex;
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+
+        .nav__item a {
+            text-decoration: none;
+            color: var(--bg-dark);
+            font-weight: 800;
+            text-transform: capitalize;
+            padding: 20px;
+            transition: background 0.3s;
+        }
+
+        .nav__item a:hover, .nav__item.active a {
+            background-color: #b4c3c7;
+            color: var(--text-main);
+        }
+
+        /* --- SERVICES PAGE SPECIFIC STYLES --- */
+        .content-wrapper {
+            width: 80%;
+            margin: 60px auto 40px; /* Space below navbar */
+            background-color: var(--white);
+            border-radius: 4px;
+            padding: 50px; 
+            box-sizing: border-box;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 40px;
+        }
+
+        .service-card {
+            border: 2px solid #99a7af;
+            border-radius: 30px;
+            padding: 30px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Centers the 5th card at the bottom */
+        .service-card:nth-child(5) {
+            grid-column: span 2;
+            width: 48%;
+            margin: 0 auto;
+        }
+
+        .service-icon {
+            width: 100px;
+            height: 100px;
+            margin-bottom: 20px;
+            object-fit: contain;
+        }
+
+        .service-card h3 {
+            color: var(--bg-dark);
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+        }
+
+        .service-card ul {
+            text-align: left;
+            padding-left: 20px;
+            margin: 0;
+            color: #333;
+        }
+
+        .service-card li {
+            margin-bottom: 8px;
+            line-height: 1.4;
+        }
+
+        /* --- FOOTER --- */
+        .site-footer {
+            background-color: var(--bg-dark);
+            color: var(--white);
+            padding: 40px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+
+        .footer-col h4 { margin-top: 0; border-bottom: 1px solid #334e5e; padding-bottom: 5px; }
+        .footer-col p { font-size: 0.9rem; margin: 5px 0; color: #cbd5e0; }
+    </style>
+</head>
+<body>
+
+    <header class="main-header">
+        <h1 class="brand-logo">
+            <span class="brand__part-one">Business</span><span class="brand__part-two">Solutions</span>
+        </h1>
+        <nav class="main-nav">
+            <ul class="nav__list">
+                <li class="nav__item"><a href="mainProject.html">Home</a></li>
+                <li class="nav__item"><a href="about.html">About us</a></li>
+                <li class="nav__item active"><a href="services.html">Services</a></li>
+                <li class="nav__item"><a href="connect.html">Connect</a></li>
+                <li class="nav__item"><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="content-wrapper">
+        <div class="services-grid">
+            <div class="service-card">
+                <img src="https://cdn-icons-png.flaticon.com/512/2210/2210153.png" alt="" class="service-icon">
+                <h3>Web Development Services</h3>
+                <ul>
+                    <li>Custom website design and development</li>
+                    <li>E-commerce solutions</li>
+                    <li>Content Management Systems (CMS)</li>
+                    <li>Progressive Web Apps (PWAs)</li>
+                    <li>Website maintenance and optimization</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <img src="https://cdn-icons-png.flaticon.com/512/4436/4436481.png" alt="" class="service-icon">
+                <h3>Software Development Services</h3>
+                <ul>
+                    <li>Custom software development</li>
+                    <li>Enterprise software solutions</li>
+                    <li>Desktop and mobile application development</li>
+                    <li>API development and integration</li>
+                    <li>Cloud-based software solutions</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <img src="https://cdn-icons-png.flaticon.com/512/2586/2586488.png" alt="" class="service-icon">
+                <h3>Mobile App Development</h3>
+                <ul>
+                    <li>Native app development (iOS, Android)</li>
+                    <li>Cross-platform app development (Flutter, React Native)</li>
+                    <li>App maintenance and upgrades</li>
+                    <li>UI/UX design for mobile apps</li>
+                    <li>Integration with backend systems and APIs</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <img src="https://cdn-icons-png.flaticon.com/512/1063/1063376.png" alt="" class="service-icon">
+                <h3>IT Consulting and Support</h3>
+                <ul>
+                    <li>Technology strategy and roadmap development</li>
+                    <li>Cloud computing solutions and migration services</li>
+                    <li>IT infrastructure setup and management</li>
+                    <li>Cybersecurity consulting and solutions</li>
+                    <li>Technical support and troubleshooting</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <img src="https://cdn-icons-png.flaticon.com/512/1998/1998087.png" alt="" class="service-icon">
+                <h3>Digital Marketing and SEO</h3>
+                <ul>
+                    <li>Search Engine Optimization (SEO)</li>
+                    <li>Social media marketing and management</li>
+                    <li>Pay-per-click (PPC) advertising</li>
+                    <li>Email marketing campaigns</li>
+                    <li>Analytics and performance optimization</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-col">
+            <h4>Contact Us</h4>
+            <p>Email: contact@business-solutions.com</p>
+            <p>Address: Zeal Chowk, Narhe, Pune 411041</p>
+            <p>Phone: +91 7773934201</p>
+        </div>
+        <div class="footer-col">
+            <h4>Get Updated</h4>
+            <p>Corporate Blog</p>
+            <p>Facebook</p>
+            <p>Twitter</p>
+        </div>
+        <div class="footer-col">
+            <p>&copy; 2026 Business Solutions</p>
+            <p>All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

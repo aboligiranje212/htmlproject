@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us | Business Solutions</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --bg-dark: #0c2635;
+            --bg-accent: #053850;
+            --light-gray: #dcdcdc;
+            --text-main: #5a6770;
+            --white: #ffffff;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(to bottom, var(--white) 140px, var(--bg-accent) 140px);
+            min-height: 100vh;
+        }
+
+        /* --- HEADER & NAV --- */
+        .main-header {
+            background-color: var(--bg-dark);
+            height: 140px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .brand-logo {
+            font-size: 64px;
+            padding-left: 10%;
+            margin: 0;
+            font-weight: normal;
+        }
+
+        .brand__part-one { color: #8f9ba2; }
+        .brand__part-two { color: #e8f1f4; }
+
+        .main-nav {
+            position: absolute;
+            bottom: -30px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80%;
+            background-color: var(--light-gray);
+            height: 60px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            z-index: 10;
+        }
+
+        .nav__list {
+            list-style: none;
+            display: flex;
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+
+        .nav__item a {
+            text-decoration: none;
+            color: var(--bg-dark);
+            font-weight: 800;
+            text-transform: capitalize;
+            padding: 20px;
+        }
+
+        .nav__item.active a {
+            background-color: #b4c3c7;
+        }
+
+        /* --- CONTACT CONTENT --- */
+        .content-wrapper {
+            width: 80%;
+            margin: 60px auto 40px;
+            background-color: var(--white);
+            border-radius: 4px;
+            padding: 80px 10%;
+            box-sizing: border-box;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            min-height: 400px;
+        }
+
+        .company-info {
+            flex: 1;
+            padding-right: 50px;
+        }
+
+        .company-info h2 {
+            color: #0c2635;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .company-info p {
+            color: var(--text-main);
+            line-height: 1.6;
+            font-size: 1.1rem;
+        }
+
+        .social-container {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding-top: 40px;
+        }
+
+        .social-container p {
+            color: var(--text-main);
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 20px;
+            font-size: 2rem;
+        }
+
+        .social-icons a {
+            color: #000;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .social-icons a:hover {
+            color: var(--bg-accent);
+        }
+
+        /* --- FOOTER --- */
+        .site-footer {
+            background-color: var(--bg-dark);
+            color: var(--white);
+            padding: 40px 10%;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .footer-col h4 { margin-top: 0; border-bottom: 1px solid #334e5e; padding-bottom: 5px; }
+        .footer-col p { font-size: 0.9rem; margin: 5px 0; color: #cbd5e0; }
+    </style>
+</head>
+<body>
+
+    <header class="main-header">
+        <h1 class="brand-logo">
+            <span class="brand__part-one">Business</span><span class="brand__part-two">Solutions</span>
+        </h1>
+        <nav class="main-nav">
+            <ul class="nav__list">
+                <li class="nav__item"><a href="mainProject.html">Home</a></li>
+                <li class="nav__item"><a href="about.html">About us</a></li>
+                <li class="nav__item"><a href="services.html">Services</a></li>
+                <li class="nav__item"><a href="connect.html">Connect With Us</a></li>
+                <li class="nav__item active"><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="content-wrapper">
+        <div class="company-info">
+            <h2>ABC</h2>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptates voluptas debitis fugiat blanditiis sed magni esse molestiae. Blanditiis, aperiam iste.</p>
+        </div>
+
+        <div class="social-container">
+            <p>Find us on</p>
+            <div class="social-icons">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="#"><i class="fa-brands fa-threads"></i></a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-col">
+            <h4>Contact Us</h4>
+            <p>Email: contact@business-solutions.com</p>
+            <p>Address: Zeal Chowk, Narhe, Pune 411041</p>
+            <p>Phone: +91 7773934201</p>
+        </div>
+        <div class="footer-col">
+            <h4>Get Updated</h4>
+            <p>Corporate Blog</p>
+            <p>Facebook</p>
+            <p>Twitter</p>
+        </div>
+        <div class="footer-col">
+            <p>&copy; 2026 Business Solutions</p>
+            <p>All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

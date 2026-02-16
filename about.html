@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us | Business Solutions</title>
+    <style>
+        :root {
+            --bg-dark: #0c2635;
+            --bg-accent: #053850;
+            --light-gray: #dcdcdc;
+            --soft-blue: #e9f2f4;
+            --text-main: #5a6770;
+            --white: #ffffff;
+        }
+
+        body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* This makes the top 140px white (header area) and the rest blue */
+    background: linear-gradient(to bottom, var(--white) 140px, var(--bg-accent) 140px);
+    min-height: 100vh;
+    color: var(--text-main);
+}
+        .main-header {
+            background-color: var(--bg-dark);
+            height: 140px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .brand-logo {
+            font-size: 64px;
+            padding-left: 10%;
+            margin: 0;
+            font-weight: normal;
+        }
+
+        .brand__part-one { color: #8f9ba2; }
+        .brand__part-two { color: #e8f1f4; }
+
+        .main-nav {
+            position: absolute;
+            bottom: -30px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80%;
+            background-color: var(--light-gray);
+            height: 60px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            z-index: 10;
+        }
+
+        .nav__list {
+            list-style: none;
+            display: flex;
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+
+        .nav__item a {
+            text-decoration: none;
+            color: var(--bg-dark);
+            font-weight: 800;
+            text-transform: capitalize;
+            padding: 20px;
+            transition: background 0.3s;
+        }
+
+        .nav__item a:hover, .nav__item.active a {
+            background-color: #b4c3c7;
+            color: var(--text-main);
+        }
+
+        /* --- ABOUT PAGE SPECIFIC CONTENT STYLES --- */
+        .content-wrapper {
+    width: 80%;
+    margin: 60px auto 0; /* Margin-top ensures it sits nicely below the floating navbar */
+    background-color: var(--white);
+    border-radius: 4px;
+    padding: 40px 50px; 
+    box-sizing: border-box;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2); /* Adds depth against the blue */
+}
+
+        .about-section h2 {
+            color: var(--bg-dark);
+            font-size: 28px;
+            margin-bottom: 20px;
+            border-bottom: 2px solid var(--light-gray);
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .about-text {
+            line-height: 1.8;
+            font-size: 1.05rem;
+            margin-bottom: 40px;
+            text-align: justify;
+        }
+
+        .highlight {
+            background-color: #fff176; /* Yellow highlight from your screenshot */
+            padding: 2px 4px;
+            font-weight: bold;
+            color: #000;
+        }
+
+        .why-choose-us h3 {
+            color: var(--bg-dark);
+            margin-top: 40px;
+        }
+
+        .why-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .why-list li {
+            margin-bottom: 15px;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        .why-list li::before {
+            content: "•";
+            color: var(--bg-accent);
+            font-weight: bold;
+            font-size: 1.5rem;
+            position: absolute;
+            left: 0;
+            top: -5px;
+        }
+
+        .why-list strong {
+            color: var(--bg-dark);
+        }
+
+        .call-to-action {
+            text-align: center;
+            margin-top: 60px;
+            padding: 30px;
+            border-top: 1px solid var(--light-gray);
+        }
+
+        .call-to-action h2 {
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            color: var(--bg-dark);
+        }
+
+        /* --- REUSED FOOTER --- */
+        .site-footer {
+            background-color: var(--bg-dark);
+            color: var(--white);
+            padding: 40px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+
+        .footer-col h4 { margin-top: 0; border-bottom: 1px solid #334e5e; padding-bottom: 5px; }
+        .footer-col p { font-size: 0.9rem; margin: 5px 0; color: #cbd5e0; }
+    </style>
+</head>
+<body>
+
+    <header class="main-header">
+        <h1 class="brand-logo">
+            <span class="brand__part-one">Business</span><span class="brand__part-two">Solutions</span>
+        </h1>
+        <nav class="main-nav">
+            <ul class="nav__list">
+                <li class="nav__item"><a href="mainProject.html">Home</a></li>
+                <li class="nav__item active"><a href="about.html">About us</a></li>
+                <li class="nav__item"><a href="services.html">Services</a></li>
+                <li class="nav__item"><a href="connect.html">Connect</a></li>
+                <li class="nav__item"><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="content-wrapper">
+        <section class="about-section">
+            <h2>ABOUT US</h2>
+            <p class="about-text">
+                Welcome to <span class="highlight">Business Solutions</span>, your trusted IT partner in the heart of Pune. With over 7 years of experience in delivering cutting-edge solutions, we specialize in web development and software development, catering to a diverse range of industries and clients. Our team comprises highly skilled professionals with expertise across multiple technologies, ensuring we provide innovative, tailored, and efficient solutions for every project. From building dynamic websites and robust applications to creating end-to-end software solutions, we are committed to turning your ideas into reality. At <span class="highlight">Business Solutions</span>, we believe in fostering long-term relationships with our clients by delivering quality-driven results, staying ahead of technological trends, and ensuring customer satisfaction at every step. Let us help you accelerate your digital transformation journey and achieve your business goals with precision and excellence.
+            </p>
+
+            <div class="why-choose-us">
+                <h3>WHY CHOOSE US?</h3>
+                <ul class="why-list">
+                    <li><strong>Proven Expertise:</strong> Over 7 years of experience in IT services.</li>
+                    <li><strong>Commitment to Quality:</strong> Delivering robust, scalable, and innovative solutions.</li>
+                    <li><strong>Client-Centric Approach:</strong> Tailored solutions designed to achieve your objectives.</li>
+                    <li><strong>Technological Leadership:</strong> Staying ahead of trends to provide future-ready digital tools.</li>
+                </ul>
+            </div>
+
+            <div class="call-to-action">
+                <h2>JOIN US IN BUILDING A FUTURE POWERED BY TECHNOLOGY. LET'S CREATE SOMETHING EXTRAORDINARY TOGETHER!</h2>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-col">
+            <h4>Contact Us</h4>
+            <p>Email: contact@business-solutions.com</p>
+            <p>Address: Zeal Chowk, Narhe, Pune 411041</p>
+            <p>Phone: +91 7773934201</p>
+        </div>
+        <div class="footer-col">
+            <h4>Get Updated</h4>
+            <p>Corporate Blog</p>
+            <p>Facebook</p>
+            <p>Twitter</p>
+        </div>
+        <div class="footer-col">
+            <p>&copy; 2026 Business Solutions</p>
+            <p>All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
